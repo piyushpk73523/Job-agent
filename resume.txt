@@ -1,0 +1,25 @@
+PIYUSH KUMAR - Full Stack Developer (MERN)
+Pune, Maharashtra | open to remote and relocation
+
+>>> REPLACE THIS WHOLE FILE WITH THE TEXT OF YOUR REAL CV. The agent writes emails using ONLY what is in this file. <<<
+
+EDUCATION
+B.Tech, Information Technology, 2024 - Jaipur Engineering College and Research Centre (CGPA 8.3)
+
+EXPERIENCE
+Software Engineer - RankArenas (Mar 2025 - Present, remote)
+- Node.js / Express backend for an SSC mock-contest platform
+- [add your real bullets, with numbers]
+Full Stack Developer Intern - WePitch (Jul - Oct 2024)
+- [add your real bullets, with numbers]
+Software Engineer Intern - Orbiter (May - Jul 2024)
+- [add your real bullets]
+Freelance AI Training - Outlier.ai (project-based)
+
+PROJECTS
+Code-Talk - real-time app built with WebSockets [add stack + what it does]
+Chalk - real-time whiteboard (Next.js, Redis, Docker) [add details]
+
+SKILLS
+MongoDB, Express.js, React.js, Node.js, MySQL, PostgreSQL, JWT, WebSockets, Redux Toolkit, Context API,
+Tailwind CSS, Bootstrap, Git. Deployment: Vercel, Render, Netlify.

@@ -1,0 +1,9 @@
+{
+  "name": "job-agent",
+  "version": "1.0.0",
+  "description": "Finds jobs matching your CV, finds recruiter emails, and drafts/sends cold emails.",
+  "type": "module",
+  "scripts": { "start": "node src/index.js", "dry": "DRY_RUN=1 node src/index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "imapflow": "^1.0.164", "nodemailer": "^6.9.14" }
+}
